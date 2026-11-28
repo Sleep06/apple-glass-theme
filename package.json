@@ -1,0 +1,63 @@
+{
+  "name": "@local/apple-glass-theme",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Blue-and-white Apple-inspired glassmorphism theme for the DeepSeek Harness Web GUI.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sleep06/apple-glass-theme.git"
+  },
+  "homepage": "https://github.com/Sleep06/apple-glass-theme#readme",
+  "bugs": {
+    "url": "https://github.com/Sleep06/apple-glass-theme/issues"
+  },
+  "author": "YG",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "theme",
+    "glassmorphism",
+    "apple",
+    "web-ui"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check client.js"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets/*.png",
+    "scripts/embed-brand.mjs",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "CHANGELOG.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

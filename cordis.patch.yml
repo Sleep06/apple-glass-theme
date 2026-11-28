@@ -1,0 +1,3 @@
+- insert:
+    - id: apple-glass-theme
+      name: '@local/apple-glass-theme'
